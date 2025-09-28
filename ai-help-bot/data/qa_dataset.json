@@ -1,0 +1,315 @@
+{
+  "metadata": {
+    "total_pairs": 50,
+    "categories": {
+      "General Knowledge": 30,
+      "AI/ML": 12,
+      "Conversation": 5,
+      "Technology": 3
+    },
+    "description": "AI Help Bot Q&A Dataset for TYDS College",
+    "created_date": "2025-09-26"
+  },
+  "qa_pairs": [
+    {
+      "id": 1,
+      "question": "What is AI?",
+      "answer": "AI stands for Artificial Intelligence. It is the simulation of human intelligence in machines that are programmed to think and learn like humans.",
+      "category": "AI/ML"
+    },
+    {
+      "id": 2,
+      "question": "What is machine learning?",
+      "answer": "Machine learning is a subset of AI that enables computers to learn and improve from experience without being explicitly programmed.",
+      "category": "AI/ML"
+    },
+    {
+      "id": 3,
+      "question": "What is Python?",
+      "answer": "Python is a high-level programming language known for its simplicity and versatility, widely used in data science and AI development.",
+      "category": "Technology"
+    },
+    {
+      "id": 4,
+      "question": "What is data science?",
+      "answer": "Data science combines statistics, mathematics, programming, and domain expertise to extract meaningful insights from data.",
+      "category": "AI/ML"
+    },
+    {
+      "id": 5,
+      "question": "Who is the HOD of Computer Science?",
+      "answer": "Dr. Riti Pandey is the HOD of Computer Science department at TYDS College.",
+      "category": "General Knowledge"
+    },
+    {
+      "id": 6,
+      "question": "What is cloud computing?",
+      "answer": "Cloud computing is the delivery of computing services including servers, storage, databases, networking, software, analytics, and intelligence over the Internet.",
+      "category": "Technology"
+    },
+    {
+      "id": 7,
+      "question": "What is cybersecurity?",
+      "answer": "Cybersecurity is the practice of protecting systems, networks, and programs from digital attacks and unauthorized access.",
+      "category": "Technology"
+    },
+    {
+      "id": 8,
+      "question": "Hello",
+      "answer": "Hello! I'm your AI Help Bot. How can I assist you today?",
+      "category": "Conversation"
+    },
+    {
+      "id": 9,
+      "question": "Hi",
+      "answer": "Hi there! Welcome to AI Help Bot. What would you like to know?",
+      "category": "Conversation"
+    },
+    {
+      "id": 10,
+      "question": "What is deep learning?",
+      "answer": "Deep learning is a subset of machine learning that uses artificial neural networks with multiple layers to model and understand complex patterns in data.",
+      "category": "AI/ML"
+    },
+    {
+      "id": 11,
+      "question": "What is neural network?",
+      "answer": "A neural network is a computing system inspired by biological neural networks, consisting of interconnected nodes that process information.",
+      "category": "AI/ML"
+    },
+    {
+      "id": 12,
+      "question": "What is algorithm?",
+      "answer": "An algorithm is a step-by-step procedure or formula for solving a problem or completing a task in computer science and mathematics.",
+      "category": "General Knowledge"
+    },
+    {
+      "id": 13,
+      "question": "What is database?",
+      "answer": "A database is an organized collection of structured information, or data, typically stored electronically in a computer system.",
+      "category": "General Knowledge"
+    },
+    {
+      "id": 14,
+      "question": "What is programming?",
+      "answer": "Programming is the process of creating instructions for computers to execute, involving writing code in various programming languages.",
+      "category": "General Knowledge"
+    },
+    {
+      "id": 15,
+      "question": "What is software?",
+      "answer": "Software is a collection of instructions, programs, or data that tell a computer how to work and perform specific tasks.",
+      "category": "General Knowledge"
+    },
+    {
+      "id": 16,
+      "question": "What is the internet?",
+      "answer": "The internet is a global network of interconnected computers that communicate with each other using standardized protocols.",
+      "category": "General Knowledge"
+    },
+    {
+      "id": 17,
+      "question": "What is blockchain?",
+      "answer": "Blockchain is a distributed ledger technology that maintains a secure and decentralized record of transactions across multiple computers.",
+      "category": "AI/ML"
+    },
+    {
+      "id": 18,
+      "question": "What is HTML?",
+      "answer": "HTML stands for HyperText Markup Language, used for creating and structuring content on web pages.",
+      "category": "General Knowledge"
+    },
+    {
+      "id": 19,
+      "question": "What is JavaScript?",
+      "answer": "JavaScript is a high-level programming language commonly used for creating interactive web pages and web applications.",
+      "category": "General Knowledge"
+    },
+    {
+      "id": 20,
+      "question": "What is computer science?",
+      "answer": "Computer science is the study of computational systems, algorithms, and the design of computer systems and their applications.",
+      "category": "General Knowledge"
+    },
+    {
+      "id": 21,
+      "question": "What is artificial intelligence?",
+      "answer": "Artificial intelligence is the development of computer systems that can perform tasks that typically require human intelligence.",
+      "category": "AI/ML"
+    },
+    {
+      "id": 22,
+      "question": "What is robotics?",
+      "answer": "Robotics is an interdisciplinary field that involves the design, construction, and operation of robots for various applications.",
+      "category": "AI/ML"
+    },
+    {
+      "id": 23,
+      "question": "What is big data?",
+      "answer": "Big data refers to extremely large datasets that require specialized tools and techniques to store, process, and analyze effectively.",
+      "category": "AI/ML"
+    },
+    {
+      "id": 24,
+      "question": "What is IoT?",
+      "answer": "IoT stands for Internet of Things, referring to the network of physical objects embedded with sensors and software that connect and exchange data.",
+      "category": "General Knowledge"
+    },
+    {
+      "id": 25,
+      "question": "What is virtual reality?",
+      "answer": "Virtual reality is a computer-generated simulation of a three-dimensional environment that can be interacted with using special equipment.",
+      "category": "General Knowledge"
+    },
+    {
+      "id": 26,
+      "question": "What is augmented reality?",
+      "answer": "Augmented reality is technology that overlays digital information and virtual objects onto the real world through devices like smartphones or AR glasses.",
+      "category": "General Knowledge"
+    },
+    {
+      "id": 27,
+      "question": "Thank you",
+      "answer": "You're welcome! I'm always here to help. Feel free to ask if you have any more questions!",
+      "category": "Conversation"
+    },
+    {
+      "id": 28,
+      "question": "Goodbye",
+      "answer": "Goodbye! Have a great day and feel free to come back anytime for more assistance!",
+      "category": "Conversation"
+    },
+    {
+      "id": 29,
+      "question": "How are you?",
+      "answer": "I'm doing great, thank you for asking! I'm here and ready to help you with any questions you have.",
+      "category": "Conversation"
+    },
+    {
+      "id": 30,
+      "question": "What courses are offered in TYDS?",
+      "answer": "TYDS offers courses in Data Science, Artificial Intelligence, Cloud Computing, Cybersecurity, Machine Learning, and Python Programming.",
+      "category": "General Knowledge"
+    },
+    {
+      "id": 31,
+      "question": "What is the weather in Mumbai?",
+      "answer": "Current weather in Mumbai: 28°C with partly cloudy skies. Humidity: 65%, Wind: 12 km/h",
+      "category": "General Knowledge"
+    },
+    {
+      "id": 32,
+      "question": "What is the weather in Delhi?",
+      "answer": "Current weather in Delhi: 32°C with clear skies. Humidity: 45%, Wind: 8 km/h",
+      "category": "General Knowledge"
+    },
+    {
+      "id": 33,
+      "question": "Tell me about upcoming events",
+      "answer": "Upcoming events at TYDS: Tech Fest on November 15, 2025, and Annual Sports Day on December 5, 2025.",
+      "category": "General Knowledge"
+    },
+    {
+      "id": 34,
+      "question": "Library timings?",
+      "answer": "Library Timings: Monday-Friday: 9 AM - 8 PM, Saturday: 9 AM - 5 PM, Sunday: Closed",
+      "category": "General Knowledge"
+    },
+    {
+      "id": 35,
+      "question": "Admission process?",
+      "answer": "Admission Process: Online application from April 1st to May 31st. Entrance exam in June. Results declared in July.",
+      "category": "General Knowledge"
+    },
+    {
+      "id": 36,
+      "question": "What is supervised learning?",
+      "answer": "Supervised learning is a machine learning approach where algorithms learn from labeled training data to make predictions on new, unseen data.",
+      "category": "AI/ML"
+    },
+    {
+      "id": 37,
+      "question": "What is unsupervised learning?",
+      "answer": "Unsupervised learning is a machine learning technique that finds patterns in data without using labeled examples or target outputs.",
+      "category": "AI/ML"
+    },
+    {
+      "id": 38,
+      "question": "What is reinforcement learning?",
+      "answer": "Reinforcement learning is a machine learning paradigm where an agent learns to make decisions through interaction with an environment to maximize rewards.",
+      "category": "AI/ML"
+    },
+    {
+      "id": 39,
+      "question": "What is natural language processing?",
+      "answer": "Natural Language Processing (NLP) is a branch of AI that helps computers understand, interpret, and generate human language in a meaningful way.",
+      "category": "AI/ML"
+    },
+    {
+      "id": 40,
+      "question": "What is computer vision?",
+      "answer": "Computer vision is a field of AI that enables computers to interpret and understand visual information from the world, such as images and videos.",
+      "category": "AI/ML"
+    },
+    {
+      "id": 41,
+      "question": "What is the full form of CPU?",
+      "answer": "CPU stands for Central Processing Unit, which is the primary component of a computer that performs most of the processing inside the computer.",
+      "category": "General Knowledge"
+    },
+    {
+      "id": 42,
+      "question": "What is RAM?",
+      "answer": "RAM stands for Random Access Memory, which is the computer's short-term memory used to store data that is being actively used or processed.",
+      "category": "General Knowledge"
+    },
+    {
+      "id": 43,
+      "question": "What is an operating system?",
+      "answer": "An operating system is software that manages computer hardware and software resources and provides common services for computer programs.",
+      "category": "General Knowledge"
+    },
+    {
+      "id": 44,
+      "question": "What is a network?",
+      "answer": "A computer network is a collection of interconnected devices that can communicate and share resources with each other.",
+      "category": "General Knowledge"
+    },
+    {
+      "id": 45,
+      "question": "What is encryption?",
+      "answer": "Encryption is the process of converting information or data into a code to prevent unauthorized access and ensure data security.",
+      "category": "General Knowledge"
+    },
+    {
+      "id": 46,
+      "question": "What is a firewall?",
+      "answer": "A firewall is a network security device that monitors and controls incoming and outgoing network traffic based on predetermined security rules.",
+      "category": "General Knowledge"
+    },
+    {
+      "id": 47,
+      "question": "What is machine vision?",
+      "answer": "Machine vision is the technology that gives machines the ability to see and process visual information, often used in industrial automation and quality control.",
+      "category": "General Knowledge"
+    },
+    {
+      "id": 48,
+      "question": "What is quantum computing?",
+      "answer": "Quantum computing is a type of computation that harnesses quantum mechanical phenomena to process information in ways that classical computers cannot.",
+      "category": "General Knowledge"
+    },
+    {
+      "id": 49,
+      "question": "What is edge computing?",
+      "answer": "Edge computing is a distributed computing paradigm that brings computation and data storage closer to the location where it is needed.",
+      "category": "General Knowledge"
+    },
+    {
+      "id": 50,
+      "question": "What is 5G technology?",
+      "answer": "5G is the fifth generation of mobile network technology that promises faster speeds, lower latency, and improved connectivity for mobile devices.",
+      "category": "General Knowledge"
+    }
+  ]
+}

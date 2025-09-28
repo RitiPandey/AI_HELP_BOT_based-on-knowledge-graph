@@ -1,0 +1,20 @@
+{
+  "college_info": {
+    "name": "TYDS College",
+    "hod_cs": "Mrs.Shweta Yande ",
+    "courses": [
+      "Data Science",
+      "Artificial Intelligence",
+      "Cloud Computing",
+      "Cybersecurity"
+    ],
+    "events": [
+      { "name": "Tech Fest", "date": "November 15, 2025" },
+      { "name": "Sports Day", "date": "December 5, 2025" }
+    ]
+  },
+  "faqs": [
+    { "question": "Library timings?", "answer": "Mon–Fri 9 AM – 8 PM" },
+    { "question": "Admission process?", "answer": "Apply online April 1 – May 31" }
+  ]
+}

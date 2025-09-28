@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Help Bot - Smart Assistant</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="chat-container">
+        <!-- Header -->
+        <header class="chat-header">
+            <div class="bot-info">
+                <div class="bot-avatar">
+                    <i class="fas fa-robot"></i>
+                </div>
+                <div class="bot-details">
+                    <h2>AI Help Bot</h2>
+                    <span class="status online">Online</span>
+                </div>
+            </div>
+            <div class="header-actions">
+                <button class="btn-icon" onclick="clearChat()">
+                    <i class="fas fa-trash"></i>
+                </button>
+                <button class="btn-icon" onclick="toggleSettings()">
+                    <i class="fas fa-cog"></i>
+                </button>
+            </div>
+        </header>
+
+        <!-- Chat Messages Area -->
+        <div class="chat-messages" id="chatMessages">
+            <div class="message bot-message">
+                <div class="message-content">
+                    <p>Hello! I'm your AI Help Bot. I can help you with:</p>
+                    <ul>
+                        <li>Weather updates</li>
+                        <li>College information</li>
+                        <li>Course details</li>
+                        <li>Event schedules</li>
+                    </ul>
+                    <p>What would you like to know?</p>
+                </div>
+                <span class="message-time">{{ current_time }}</span>
+            </div>
+        </div>
+
+        <!-- Quick Questions -->
+        <div class="quick-questions">
+            <h3>Quick Questions:</h3>
+            <div class="question-buttons">
+                <button class="question-btn" onclick="askQuestion('What\'s the weather in Mumbai?')">
+                    <i class="fas fa-cloud-sun"></i> Weather
+                </button>
+                <button class="question-btn" onclick="askQuestion('Who is HOD of Computer Science?')">
+                    <i class="fas fa-user-tie"></i> Faculty
+                </button>
+                <button class="question-btn" onclick="askQuestion('Tell me about upcoming events')">
+                    <i class="fas fa-calendar"></i> Events
+                </button>
+                <button class="question-btn" onclick="askQuestion('What courses are available?')">
+                    <i class="fas fa-book"></i> Courses
+                </button>
+            </div>
+        </div>
+
+        <!-- Input Area -->
+        <div class="chat-input">
+            <div class="input-group">
+                <input type="text" 
+                       id="messageInput" 
+                       placeholder="Type your message here..." 
+                       onkeypress="handleKeyPress(event)">
+                <button class="send-btn" onclick="sendMessage()">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Typing Indicator -->
+        <div class="typing-indicator" id="typingIndicator" style="display: none;">
+            <div class="typing-dots">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <span class="typing-text">Bot is typing...</span>
+        </div>
+    </div>
+
+    <!-- Settings Panel -->
+    <div class="settings-panel" id="settingsPanel">
+        <div class="settings-header">
+            <h3>Settings</h3>
+            <button onclick="toggleSettings()">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="settings-content">
+            <div class="setting-item">
+                <label>Dark Mode</label>
+                <input type="checkbox" id="darkModeToggle" onchange="toggleDarkMode()">
+            </div>
+            <div class="setting-item">
+                <label>Sound Effects</label>
+                <input type="checkbox" id="soundToggle" checked>
+            </div>
+            <div class="setting-item">
+                <label>Response Speed</label>
+                <select id="responseSpeed">
+                    <option value="fast">Fast</option>
+                    <option value="normal" selected>Normal</option>
+                    <option value="slow">Slow</option>
+                </select>
+            </div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

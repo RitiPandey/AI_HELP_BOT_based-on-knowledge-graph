@@ -1,0 +1,37 @@
+{
+  "greetings": {
+    "hello": "Hello! I'm your AI Help Bot. How can I assist you today?",
+    "hi": "Hi there! Welcome to AI Help Bot. What would you like to know?",
+    "good morning": "Good morning! Ready to help you with any information you need.",
+    "good evening": "Good evening! How can I help you today?"
+  },
+  "weather_responses": {
+    "mumbai": "Current weather in Mumbai: 28°C with partly cloudy skies. Humidity: 65%, Wind: 12 km/h",
+    "delhi": "Current weather in Delhi: 32°C with clear skies. Humidity: 45%, Wind: 8 km/h",
+    "bangalore": "Current weather in Bangalore: 24°C with light rain. Humidity: 78%, Wind: 15 km/h",
+    "default": "Weather information is currently being updated. Please try again in a moment."
+  },
+  "college_responses": {
+    "hod_cs": "Dr. Riti Pandey is the HOD of Computer Science department. Office: Room 301, Contact: riti.pandey@college.edu",
+    "courses_tyds": "TYDS offers courses in Data Science, Artificial Intelligence, Cloud Computing, Cybersecurity, Machine Learning, and Python Programming.",
+    "upcoming_events": "Upcoming college events: Tech Fest on November 15, 2025, Annual Sports Day on December 5, 2025, Cultural Night on December 20, 2025",
+    "library_timings": "Library Timings: Monday-Friday: 9 AM - 8 PM, Saturday: 9 AM - 5 PM, Sunday: Closed",
+    "admission_process": "Admission Process: Online application from April 1st to May 31st. Entrance exam in June. Results in July."
+  },
+  "error_responses": {
+    "not_found": "I'm sorry, I couldn't find information about that. Could you please rephrase your question?",
+    "api_error": "I'm experiencing technical difficulties. Please try again in a moment.",
+    "general_error": "Something went wrong. Please contact support if this continues."
+  },
+  "help_responses": {
+    "what_can_you_do": "I can help you with:\n• Weather updates for major cities\n• College information (courses, faculty, events)\n• Library and admission details\n• General queries about TYDS",
+    "sample_questions": [
+      "What's the weather in Mumbai?",
+      "Who is the HOD of Computer Science?",
+      "Tell me about upcoming events",
+      "What courses are available in TYDS?",
+      "Library timings?",
+      "Admission process?"
+    ]
+  }
+}

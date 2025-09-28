@@ -1,0 +1,15 @@
+{
+  "nodes": [
+    { "id": "College", "type": "Institution" },
+    { "id": "TYDS", "type": "Department" },
+    { "id": "Dr. Riti Pandey", "type": "Faculty" },
+    { "id": "Data Science", "type": "Course" },
+    { "id": "Tech Fest", "type": "Event" }
+  ],
+  "edges": [
+    { "source": "College", "target": "TYDS" },
+    { "source": "TYDS", "target": "Dr. Riti Pandey" },
+    { "source": "TYDS", "target": "Data Science" },
+    { "source": "College", "target": "Tech Fest" }
+  ]
+}
